@@ -21,3 +21,4 @@ The Standard Model of Particle Physics
 | Higgs boson   | H      | 0    | 0       | 125                     |
 | stop          | t&#771; | 0   | 2/3     | 400                     |
 | neutralino    | χ&#771; | 1/2 | 0       | 280                     |
+| Giton		| G      | 2    | 0	  | 750
